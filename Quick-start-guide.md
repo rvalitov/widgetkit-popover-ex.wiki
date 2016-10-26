@@ -1,11 +1,5 @@
 # Installation
-## For Joomla!
-1. Download the [latest release](https://github.com/rvalitov/widgetkit-popover-ex/releases/latest) of the widget.
-2. Extract the folder _popover_ex_ from the downloaded archive to _/administrator/components/com_widgetkit/plugins/widgets_, so that you will have a folder _/administrator/components/com_widgetkit/plugins/widgets/popover_ex_.
-
-## For Wordpress
-1. Download the [latest release](https://github.com/rvalitov/widgetkit-popover-ex/releases/latest) of the widget.
-2. Extract the folder _popover_ex_ from the downloaded archive to _/wp-content/plugins/widgetkit/plugins/widgets_, so that you will have a folder _/wp-content/plugins/widgetkit/plugins/widgets/popover_ex_.
+Follow the instructions [here](https://github.com/rvalitov/widgetkit-popover-ex/wiki/How-to-install).
 
 # Usage
 The widget has built-in tooltips for all options, so, that it is quite easy to use it.
