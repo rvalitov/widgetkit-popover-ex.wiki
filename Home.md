@@ -7,6 +7,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 ### [Quick start guide](https://github.com/rvalitov/widgetkit-popover-ex/wiki/Quick-start-guide)
 
 ## Installation
+* [System requirements](https://github.com/rvalitov/widgetkit-popover-ex/wiki/System-requirements)
 * [How to install](https://github.com/rvalitov/widgetkit-popover-ex/wiki/How-to-install)
 * [How to update](https://github.com/rvalitov/widgetkit-popover-ex/wiki/How-to-update)
 * [How to uninstall](https://github.com/rvalitov/widgetkit-popover-ex/wiki/How-to-uninstall)
@@ -24,6 +25,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 
 If you experience problems with the widget or it doesn't work as expected, then please, read the following articles:
 
+* [**Do it first!** Widget validation checks](https://github.com/rvalitov/widgetkit-popover-ex/wiki/Widget-Validation-Checks)
 * [Translation issues](https://github.com/rvalitov/widgetkit-popover-ex/wiki/Translation-issues)
 * [Prerelease versions](https://github.com/rvalitov/widgetkit-popover-ex/wiki/Prerelease-versions)
 
