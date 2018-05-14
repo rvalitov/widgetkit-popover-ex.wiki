@@ -60,6 +60,3 @@ You should also set the main popover image. We don't need to set the _Image_ fie
 You should define the location of each item (_LEFT_, _TOP_ positions) and add the related content (media, title, text). And the main option here is the _CUSTOM TOGGLE IMAGE_ that defines the image used for the icon of this item:
 
 ![Popover individual custom unique icons](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-popover-ex/images/individual-pins.jpeg)
-
-## The Live Example
-[Click here](https://pelandmeni.com/en/) to see the example above online on a real website. The widget is located in the middle of the page.
